@@ -6,7 +6,6 @@
 
 FPGA tools such as Vivado optimize a circuit, but they must keep its cycle-by-cycle behavior. Bigger gains often need the code itself to be rewritten. We tested whether large language models (LLMs) can do that safely, using 14 designs and two models.
 
-🏆 This work won **second place** in the ICCD 2025 LLMs for Hardware Design Challenge.
 
 > [!NOTE]
 > This repository holds the prompts, results and figures from our manuscript for *IEEE Design & Test*, which isn't published yet. The RTL designs, testbenches and Vivado reports aren't included.
